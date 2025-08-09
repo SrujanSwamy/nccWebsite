@@ -107,21 +107,23 @@ nav a:hover, nav a.active {
   background: rgba(15, 52, 96, 0.98);
   padding: 20px;
   backdrop-filter: blur(15px);
+  
 }
 
 .mobile-nav.active {
   display: block;
+  
 }
 
 .mobile-nav a {
   display: block;
   padding: 12px 0;
+  text-decoration: none;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Main Content */
-main {
-  margin-top: 80px;
+.mobile-nav a {
+  color: white;
 }
 
 .section {
@@ -567,6 +569,13 @@ footer {
     padding: 0 15px;
   }
 
+  .logo {
+    display: none;
+  }
+  
+  .logo-section{
+    justify-content:left ;
+  }
   nav {
     display: none;
   }
