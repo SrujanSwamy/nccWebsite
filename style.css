@@ -588,6 +588,31 @@ main {
   line-height: 1.6;
 }
 
+/* Mobile Gallery Button */
+.mobile-gallery-btn {
+  display: none; /* Hidden on desktop */
+  width: 100%;
+  padding: 12px 20px;
+  margin-top: 15px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mobile-gallery-btn:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.mobile-gallery-btn:active {
+  transform: translateY(0);
+}
+
 /* Schedule Grid */
 .schedule-grid {
   display: grid;
@@ -1006,6 +1031,16 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  /* Show mobile gallery buttons on mobile */
+  .mobile-gallery-btn {
+    display: block !important;
+  }
+
+  /* Hide click overlay on mobile */
+  .click-overlay {
+    display: none !important;
+  }
+
   .officer-card {
     height: 320px; /* Same as cadet mobile height */
     max-width: 260px; /* Same as cadet mobile width */
@@ -1338,7 +1373,7 @@ footer {
 
   .carousel-slide {
     padding: 0; /* no padding on mobile */
-    align-items: flex-start; /* keep consistent top alignment */
+    align-items: center; /* keep consistent top alignment */
   }
 
   .carousel-slide img {
