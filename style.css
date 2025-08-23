@@ -254,6 +254,7 @@ main {
   line-height: 1.7;
   color: #374151;
   margin-bottom: 20px;
+  text-align: justify;
 }
 
 .about-text p:last-child {
@@ -263,8 +264,10 @@ main {
 /* Officers Grid */
 .officers-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Same as cadets */
   gap: 30px;
+  max-width: 700px; /* Same as cadets */
+  margin: 0 auto; /* Same centering as cadets */
   margin-top: 40px;
 }
 
@@ -275,6 +278,10 @@ main {
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
   border: 1px solid #e2e8f0;
   transition: all 0.3s ease;
+  height: 350px; /* Same as cadet cards */
+  width: 100%;
+  max-width: 280px; /* Same as cadet cards */
+  margin: 0 auto; /* Same centering */
 }
 
 .officer-card:hover {
@@ -284,58 +291,108 @@ main {
 
 .officer-photo {
   position: relative;
-  height: 250px;
+  height: 100%; /* Full height like cadets */
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
+/* Same photo sizing as cadets - fill entire card without white spaces */
 .officer-photo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: cover; /* Same as cadets - fill entire card */
+  object-position: center top; /* Same as cadets - focus on upper body/face */
 }
 
 .photo-placeholder {
-  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
   height: 100%;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
-  font-weight: 600;
+  display: none;
   align-items: center;
   justify-content: center;
-  font-size: 1.1rem;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
 }
 
-.officer-info {
-  padding: 25px;
-  text-align: center;
+/* Overlay for officer details - same as cadets */
+.officer-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 75%; /* Same as cadets */
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.6) 50%,
+    rgba(0, 0, 0, 0.3) 80%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  transform: translateY(100%);
+  transition: transform 0.4s ease;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
 }
 
-.officer-info h4 {
+.officer-card:hover .officer-overlay {
+  transform: translateY(0);
+}
+
+.officer-details {
+  color: white;
+  text-align: left;
+  width: 100%;
+}
+
+.officer-details h4 {
   font-size: 1.3rem;
-  color: #1e293b;
-  margin-bottom: 10px;
-  font-weight: 600;
+  margin-bottom: 8px;
+  font-weight: 700;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 }
 
-.officer-name {
-  font-size: 1.1rem;
-  font-weight: 600;
+.officer-details .officer-name {
   color: #ff6b35;
+  font-weight: 600;
   margin-bottom: 5px;
+  font-size: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 }
 
-.officer-rank {
-  color: #64748b;
-  font-weight: 500;
+.officer-details .officer-rank {
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.officer-details .officer-description {
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.4;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Remove the old officer-info styling since we're using overlay now */
+.officer-info {
+  display: none;
 }
 
 /* Cadets Grid */
 .cadets-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Slightly wider for officer photos */
   gap: 30px;
-  max-width: 800px;
+  max-width: 700px; /* Adjusted for better layout */
   margin: 0 auto;
 }
 
@@ -346,6 +403,10 @@ main {
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
   border: 1px solid #e2e8f0;
   transition: all 0.3s ease;
+  height: 350px; /* Taller for officer photos (head to stomach) */
+  width: 100%;
+  max-width: 280px; /* Adjusted width for officer photos */
+  margin: 0 auto; /* Center the cards */
 }
 
 .cadet-card:hover {
@@ -355,37 +416,103 @@ main {
 
 .cadet-photo {
   position: relative;
-  height: 200px;
+  height: 100%;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
+/* Passport photo sizing - fill entire card without white spaces */
 .cadet-photo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: cover; /* Fill entire card, slight cropping if needed to avoid white spaces */
+  object-position: center top; /* Focus on upper body/face area for officer photos */
 }
 
-.cadet-info {
-  padding: 20px;
-  text-align: center;
-}
+/* Remove the complex aspect-ratio and fallback code */
 
-.cadet-info h4 {
-  font-size: 1.2rem;
-  color: #1e293b;
-  margin-bottom: 8px;
+/* Photo placeholder styling for cadets */
+.cadet-photo .photo-placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  color: white;
   font-weight: 600;
+  font-size: 1rem;
 }
 
-.cadet-rank {
+/* Overlay for cadet details */
+.cadet-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 75%; /* Covers 75% of the photo */
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.6) 50%,
+    rgba(0, 0, 0, 0.3) 80%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  transform: translateY(100%);
+  transition: transform 0.4s ease;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+}
+
+.cadet-card:hover .cadet-overlay {
+  transform: translateY(0);
+}
+
+.cadet-details {
+  color: white;
+  text-align: left;
+  width: 100%;
+}
+
+.cadet-details h4 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.cadet-details .cadet-rank {
   color: #ff6b35;
   font-weight: 600;
   margin-bottom: 5px;
+  font-size: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 }
 
-.cadet-branch {
-  color: #64748b;
+.cadet-details .cadet-branch {
+  color: #e2e8f0;
   font-size: 0.9rem;
+  margin-bottom: 8px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.cadet-details .cadet-description {
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.4;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Remove the old cadet-info styling since we're using overlay now */
+.cadet-info {
+  display: none;
 }
 
 /* Training Grid */
@@ -403,6 +530,7 @@ main {
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
   border: 1px solid #e2e8f0;
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 .training-category:hover {
@@ -420,6 +548,28 @@ main {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* Click overlay for training cards */
+.click-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.training-category:hover .click-overlay {
+  opacity: 1;
 }
 
 .training-info {
@@ -788,18 +938,28 @@ footer {
 
 /* Responsive Design */
 @media (max-width: 768px) {
+  header {
+    padding: 10px 0;
+  }
+
   .header-content {
     flex-direction: column;
-    gap: 15px;
-    padding: 0 15px;
+    gap: 10px;
+    padding: 0 10px;
   }
 
   .logo {
-    display: none;
+    width: 40px;
+    height: 40px;
+  }
+  
+  .logo-img {
+    height: 40px !important;
   }
   
   .logo-section {
-    justify-content: left;
+    justify-content: center;
+    width: 100%;
   }
   
   nav {
@@ -846,8 +1006,59 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  .officer-card {
+    height: 320px; /* Same as cadet mobile height */
+    max-width: 260px; /* Same as cadet mobile width */
+  }
+
+  .officer-overlay {
+    padding: 15px; /* Same as cadet mobile padding */
+  }
+
+  .officer-details h4 {
+    font-size: 1.1rem;
+  }
+
+  .officer-details .officer-name {
+    font-size: 0.9rem;
+  }
+
+  .officer-details .officer-rank {
+    font-size: 0.8rem;
+  }
+
+  .officer-details .officer-description {
+    font-size: 0.8rem;
+  }
+
   .cadets-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cadet-card {
+    height: 320px; /* Taller mobile height for officer photos */
+    max-width: 260px; /* Adjusted mobile width */
+  }
+
+  .cadet-overlay {
+    padding: 15px;
+  }
+
+  .cadet-details h4 {
+    font-size: 1.1rem;
+  }
+
+  .cadet-details .cadet-rank {
+    font-size: 0.9rem;
+  }
+
+  .cadet-details .cadet-branch {
+    font-size: 0.8rem;
+  }
+
+  .cadet-details .cadet-description {
+    font-size: 0.8rem;
   }
 
   .event-item,
@@ -929,6 +1140,239 @@ footer {
 
 .slide-up {
   animation: slideUp 0.6s ease-out;
+}
+
+/* Training Photo Carousel */
+.carousel-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.carousel-container {
+  background: white;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 900px;
+  max-height: 90%;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.carousel-header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.close-carousel {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.3s ease;
+}
+
+.close-carousel:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.carousel-content {
+  padding: 0;
+}
+
+.carousel-slide-container {
+  position: relative;
+  height: 600px; /* balanced height for photos */
+  overflow: hidden;
+}
+
+.carousel-slides {
+  display: flex;
+  transition: transform 0.5s ease;
+  height: 100%;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  height: 100%;
+  display: flex;
+  /* align to top so image uses available vertical space without centering gap */
+  align-items:center;
+  justify-content: center;
+  background: #f8f9fa;
+  padding: 0; /* no padding to maximize image area */
+}
+
+.carousel-slide img {
+  /* prefer filling the slide vertically to avoid top/bottom gaps */
+  height: 100%;
+  width: auto; /* preserve aspect ratio */
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.carousel-nav:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-prev {
+  left: 15px;
+}
+
+.carousel-next {
+  right: 15px;
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  gap: 10px;
+  background: white;
+}
+
+.carousel-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.carousel-indicator.active {
+  background: #667eea;
+  transform: scale(1.2);
+}
+
+.carousel-indicator:hover {
+  background: #94a3b8;
+}
+
+/* Carousel placeholder for missing images */
+.carousel-slide .image-placeholder {
+  width: 90%; /* Increased to match image sizing */
+  height: 80%; /* Large but not overwhelming */
+  max-width: 800px; /* Increased maximum */
+  max-height: 550px; /* Increased maximum */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  text-align: center;
+  padding: 30px;
+  font-size: 1.1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .carousel-container {
+    width: 95%;
+    max-height: 85%;
+  }
+  
+  .carousel-header {
+    padding: 15px 20px;
+  }
+  
+  .carousel-header h3 {
+    font-size: 1.2rem;
+  }
+  
+  .carousel-slide-container {
+    height: 420px; /* mobile height tuned for phones */
+  }
+
+  .carousel-slide {
+    padding: 0; /* no padding on mobile */
+    align-items: flex-start; /* keep consistent top alignment */
+  }
+
+  .carousel-slide img {
+    height: 100%;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .carousel-slide .image-placeholder {
+    width: 90%;
+    height: 80%;
+    max-width: 420px;
+    max-height: 340px;
+    font-size: 1rem;
+    padding: 18px;
+  }
+  
+  .carousel-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+  
+  .carousel-prev {
+    left: 10px;
+  }
+  
+  .carousel-next {
+    right: 10px;
+  }
+  
+  .carousel-indicators {
+    padding: 15px;
+  }
 }
 
 @keyframes slideUp {
