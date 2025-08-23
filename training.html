@@ -10,9 +10,11 @@
   <header>
     <div class="header-content">
       <div class="logo-section">
-        <div class="logo">NCC</div>
+        <div class="logo">
+          <img src="images/ncc-logo.png" alt="NCC Logo" class="logo-img">
+        </div>
         <div class="logo-text">
-          <h1>NCC [2 KAR ENGR COY]</h1>
+          <h1>2 KAR ENGR COY NCC</h1>
           <p>National Institute of Technology Karnataka</p>
         </div>
       </div>
@@ -49,11 +51,14 @@
         
         <div class="training-grid">
           <!-- Drill Training -->
-          <div class="training-category">
+          <div class="training-category" data-training="drill" onclick="openCarousel('drill')">
             <div class="training-photo">
               <img src="images/training/drill-training.jpg" alt="Drill Training">
               <div class="photo-placeholder">
                 <span>Drill Training Photo</span>
+              </div>
+              <div class="click-overlay">
+                <span>Click to view gallery</span>
               </div>
             </div>
             <div class="training-info">
@@ -63,11 +68,14 @@
           </div>
 
           <!-- Field Training -->
-          <div class="training-category">
+          <div class="training-category" data-training="field" onclick="openCarousel('field')">
             <div class="training-photo">
               <img src="images/training/field-training.jpg" alt="Field Training" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
                 <span>Field Training Photo</span>
+              </div>
+              <div class="click-overlay">
+                <span>Click to view gallery</span>
               </div>
             </div>
             <div class="training-info">
@@ -77,11 +85,14 @@
           </div>
 
           <!-- Weapon Training -->
-          <div class="training-category">
+          <div class="training-category" data-training="weapon" onclick="openCarousel('weapon')">
             <div class="training-photo">
               <img src="images/training/weapon-training.jpg" alt="Weapon Training" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
                 <span>Weapon Training Photo</span>
+              </div>
+              <div class="click-overlay">
+                <span>Click to view gallery</span>
               </div>
             </div>
             <div class="training-info">
@@ -91,11 +102,14 @@
           </div>
 
           <!-- Adventure Training -->
-          <div class="training-category">
+          <div class="training-category" data-training="adventure" onclick="openCarousel('adventure')">
             <div class="training-photo">
               <img src="images/training/adventure-training.jpg" alt="Adventure Training" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
                 <span>Adventure Training Photo</span>
+              </div>
+              <div class="click-overlay">
+                <span>Click to view gallery</span>
               </div>
             </div>
             <div class="training-info">
@@ -105,11 +119,14 @@
           </div>
 
           <!-- Camp Training -->
-          <div class="training-category">
+          <div class="training-category" data-training="camp" onclick="openCarousel('camp')">
             <div class="training-photo">
               <img src="images/training/camp-training.jpg" alt="Camp Training" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
                 <span>Camp Training Photo</span>
+              </div>
+              <div class="click-overlay">
+                <span>Click to view gallery</span>
               </div>
             </div>
             <div class="training-info">
@@ -119,11 +136,14 @@
           </div>
 
           <!-- Leadership Training -->
-          <div class="training-category">
+          <div class="training-category" data-training="leadership" onclick="openCarousel('leadership')">
             <div class="training-photo">
               <img src="images/training/leadership-training.jpg" alt="Leadership Training" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
                 <span>Leadership Training Photo</span>
+              </div>
+              <div class="click-overlay">
+                <span>Click to view gallery</span>
               </div>
             </div>
             <div class="training-info">
@@ -230,6 +250,28 @@
     </section>
   </main>
 
+  <!-- Training Photo Carousel Modal -->
+  <div id="trainingCarousel" class="carousel-modal">
+    <div class="carousel-container">
+      <div class="carousel-header">
+        <h3 id="carouselTitle">Training Photos</h3>
+        <button class="close-carousel" onclick="closeCarousel()">&times;</button>
+      </div>
+      <div class="carousel-content">
+        <div class="carousel-slide-container">
+          <button class="carousel-nav carousel-prev" onclick="changeSlide(-1)">&#8249;</button>
+          <div class="carousel-slides" id="carouselSlides">
+            <!-- Images will be loaded here dynamically -->
+          </div>
+          <button class="carousel-nav carousel-next" onclick="changeSlide(1)">&#8250;</button>
+        </div>
+        <div class="carousel-indicators" id="carouselIndicators">
+          <!-- Indicators will be loaded here dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
   <footer>
     <div class="footer-content">
       <p>&copy; 2025 NCC 2 KAR ENGR COY - National Institute of Technology Karnataka | Unity and Discipline</p>
@@ -243,5 +285,6 @@
   </footer>
 
   <script src="js/ncc-main.js"></script>
+  <script src="js/training-carousel.js"></script>
 </body>
 </html>
