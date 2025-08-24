@@ -1136,6 +1136,29 @@ footer {
   color: #ff6b35;
 }
 
+/* Join NCC Button */
+.join-ncc-btn {
+  background: linear-gradient(90deg, #ff416c 0%, #ff4b2b 100%);
+  color: #fff;
+  border: none;
+  border-radius: 40px;
+  padding: 18px 40px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(255,65,108,0.15);
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.join-ncc-btn:hover {
+  background: linear-gradient(90deg, #ff4b2b 0%, #ff416c 100%);
+  transform: scale(1.05);
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
   header {
