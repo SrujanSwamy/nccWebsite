@@ -132,15 +132,20 @@ main {
 /* Hero Section */
 .hero {
   background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), 
-              url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23334155" width="1200" height="600"/><g fill="%23475569" opacity="0.3"><circle cx="200" cy="150" r="80"/><circle cx="800" cy="250" r="120"/><circle cx="1000" cy="400" r="90"/><rect x="300" y="200" width="150" height="100" rx="10"/><rect x="600" y="350" width="200" height="80" rx="8"/></g><text x="600" y="300" text-anchor="middle" fill="%23e2e8f0" font-family="Arial" font-size="24" font-weight="bold">NCC CADETS PARADE</text></svg>');
+              url('images/1.jpg');
+              /* url('images/ncc-training.jpg'),
+              url('images/ncc-cadets.jpg'); */
   background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
+  background-position: center center;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
   text-align: center;
   padding: 80px 40px 60px;
   color: white;
   position: relative;
   min-height: 300px;
+  /* background-origin: content-box; */
+  /* background-clip: content-box; */
 }
 
 .hero::before {
