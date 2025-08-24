@@ -7,22 +7,22 @@ let currentTrainingType = '';
 const trainingImages = {
   drill: [
     {
-      src: 'images/training/drill/drill-1.jpg',
+      src: 'images/training/drill/1.jpg',
       alt: 'Drill Training - Parade Formation',
       caption: 'Cadets practicing parade formation'
     },
     {
-      src: 'images/training/drill/drill-2.jpg',
+      src: 'images/training/drill/2.jpg',
       alt: 'Drill Training - Ceremonial Drill',
       caption: 'Ceremonial drill practice session'
     },
     {
-      src: 'images/training/drill/drill-3.jpg',
+      src: 'images/training/drill/3.jpg',
       alt: 'Drill Training - Precision Movements',
       caption: 'Precision drill movements'
     },
     {
-      src: 'images/training/drill/drill-4.jpg',
+      src: 'images/training/drill/4.jpg',
       alt: 'Drill Training - Group Formation',
       caption: 'Group formation and coordination'
     }
@@ -51,22 +51,37 @@ const trainingImages = {
   ],
   weapon: [
     {
-      src: 'images/training/weapon/weapon-1.jpg',
+      src: 'images/training/weapon training/1.jpg',
       alt: 'Weapon Training - Rifle Drill',
       caption: 'Rifle drill and weapon handling'
     },
     {
-      src: 'images/training/weapon/weapon-2.jpg',
+      src: 'images/training/weapon training/2.jpg',
       alt: 'Weapon Training - Marksmanship',
       caption: 'Marksmanship training session'
     },
     {
-      src: 'images/training/weapon/weapon-3.jpg',
+      src: 'images/training/weapon training/3.jpg',
       alt: 'Weapon Training - Safety Protocol',
       caption: 'Weapon safety and maintenance'
     },
     {
-      src: 'images/training/weapon/weapon-4.jpg',
+      src: 'images/training/weapon training/4.jpg',
+      alt: 'Weapon Training - Target Practice',
+      caption: 'Target practice and accuracy training'
+    },
+    {
+      src: 'images/training/weapon training/5.jpg',
+      alt: 'Weapon Training - Target Practice',
+      caption: 'Target practice and accuracy training'
+    },
+    {
+      src: 'images/training/weapon training/6.jpg',
+      alt: 'Weapon Training - Target Practice',
+      caption: 'Target practice and accuracy training'
+    },
+    {
+      src: 'images/training/weapon training/7.jpg',
       alt: 'Weapon Training - Target Practice',
       caption: 'Target practice and accuracy training'
     }
