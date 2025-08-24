@@ -126,14 +126,15 @@ nav a:hover, nav a.active {
 
 /* Main Content */
 main {
-  margin-top: 80px;
+  margin-top: 0; /* Remove margin to make carousel full viewport */
 }
 
 /* Hero Carousel Section */
 .hero-carousel {
   position: relative;
-  height: 80vh; /* Increased height further */
-  min-height: 600px; /* Minimum height for smaller screens */
+  height: 100vh; /* Full viewport height */
+  width: 100vw; /* Full viewport width */
+  margin-left: calc(50% - 50vw); /* Center and expand beyond container */
   overflow: hidden;
 }
 
@@ -167,7 +168,8 @@ main {
               url('images/1.jpg');
   background-size: cover;
   background-position: center center;
-  background-attachment: fixed;
+  background-attachment: scroll; /* Changed from fixed for better mobile support */
+  background-repeat: no-repeat;
 }
 
 .hero-slide:nth-child(1)::before {
@@ -185,7 +187,8 @@ main {
               url('images/ncc-training.jpg');
   background-size: cover;
   background-position: center center;
-  background-attachment: fixed;
+  background-attachment: scroll; /* Changed from fixed for better mobile support */
+  background-repeat: no-repeat;
 }
 
 .hero-slide:nth-child(2)::before {
@@ -203,7 +206,8 @@ main {
               url('images/ncc-cadets.jpg');
   background-size: cover;
   background-position: center center;
-  background-attachment: fixed;
+  background-attachment: scroll; /* Changed from fixed for better mobile support */
+  background-repeat: no-repeat;
 }
 
 .hero-slide:nth-child(3)::before {
@@ -300,18 +304,25 @@ main {
 
 /* Mobile responsiveness for hero carousel */
 @media (max-width: 768px) {
+  main {
+    margin-top: 70px; /* Add top margin on mobile to account for header */
+  }
+  
   .hero-carousel {
-    height: 60vh;
+    height: 70vh; /* Reduced height on mobile */
+    width: 100vw;
+    margin-left: calc(50% - 50vw); /* Keep full width */
     min-height: 400px;
   }
   
-  /* Fix background attachment for mobile */
+  /* Ensure background images don't overflow on mobile */
   .hero-slide:nth-child(1),
   .hero-slide:nth-child(2),
   .hero-slide:nth-child(3) {
     background-attachment: scroll !important;
     background-size: cover !important;
     background-position: center center !important;
+    background-repeat: no-repeat !important;
   }
   
   .hero-content {
@@ -439,9 +450,9 @@ main {
 /* Officers Grid */
 .officers-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Same as cadets */
+  grid-template-columns: repeat(3, 1fr); /* Exactly 3 cards per row */
   gap: 30px;
-  max-width: 700px; /* Same as cadets */
+  max-width: 900px; /* Increased to accommodate 3 cards */
   margin: 0 auto; /* Same centering as cadets */
   margin-top: 40px;
 }
@@ -1196,9 +1207,7 @@ footer {
     right: 20px;
   }
 
-  main {
-    margin-top: 100px;
-  }
+  /* Main margin is handled by hero carousel mobile section */
 
   .hero {
     padding: 60px 20px 40px;
