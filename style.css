@@ -129,102 +129,43 @@ main {
   margin-top: 0; /* Remove margin to make carousel full viewport */
 }
 
-/* Hero Carousel Section */
-.hero-carousel {
+/* Hero Section */
+.hero {
   position: relative;
   height: 100vh; /* Full viewport height */
   width: 100vw; /* Full viewport width */
   margin-left: calc(50% - 50vw); /* Center and expand beyond container */
+  padding-top: 80px; /* Reduced padding since we're centering content */
   overflow: hidden;
-}
-
-.hero-slides {
-  position: relative;
-  height: 100%;
-  width: 100%;
-}
-
-.hero-slide {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  transition: opacity 1s ease-in-out;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), 
+              url('images/hero_section/1.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
   display: flex;
-  align-items: center;
+  align-items: center; /* Changed back to center for vertical centering */
   justify-content: center;
   text-align: center;
   color: white;
+  box-sizing: border-box; /* Ensure padding is included in height calculation */
 }
 
-.hero-slide.active {
-  opacity: 1;
-}
-
-.hero-slide:nth-child(1) {
-  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), 
-              url('images/1.jpg');
-  background-size: cover;
-  background-position: center center;
-  background-attachment: scroll; /* Changed from fixed for better mobile support */
-  background-repeat: no-repeat;
-}
-
-.hero-slide:nth-child(1)::before {
+.hero::before {
   content: '';
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, rgba(15, 52, 96, 0.5), rgba(25, 42, 86, 0.4)); /* Reduced transparency */
-}
-
-.hero-slide:nth-child(2) {
-  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), 
-              url('images/ncc-training.jpg');
-  background-size: cover;
-  background-position: center center;
-  background-attachment: scroll; /* Changed from fixed for better mobile support */
-  background-repeat: no-repeat;
-}
-
-.hero-slide:nth-child(2)::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, rgba(15, 52, 96, 0.5), rgba(25, 42, 86, 0.4)); /* Reduced transparency */
-}
-
-.hero-slide:nth-child(3) {
-  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), 
-              url('images/ncc-cadets.jpg');
-  background-size: cover;
-  background-position: center center;
-  background-attachment: scroll; /* Changed from fixed for better mobile support */
-  background-repeat: no-repeat;
-}
-
-.hero-slide:nth-child(3)::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, rgba(15, 52, 96, 0.5), rgba(25, 42, 86, 0.4)); /* Reduced transparency */
+  background: linear-gradient(135deg, rgba(15, 52, 96, 0.5), rgba(25, 42, 86, 0.4));
 }
 
 .hero-content {
   position: relative;
   z-index: 2;
   max-width: 900px;
-  margin: 0 auto;
+  margin: 0 auto; /* Removed top margin since content is now centered */
   padding: 0 20px;
 }
 
@@ -244,89 +185,28 @@ main {
   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
 }
 
-/* Carousel Navigation */
-.hero-nav {
-  position: absolute;
-  top: 50%;
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  padding: 0 30px;
-  z-index: 3;
-  transform: translateY(-50%);
-}
-
-.hero-prev, .hero-next {
-  background: rgba(255, 255, 255, 0.2);
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  color: white;
-  font-size: 2rem;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  backdrop-filter: blur(10px);
-}
-
-.hero-prev:hover, .hero-next:hover {
-  background: rgba(255, 255, 255, 0.3);
-  border-color: rgba(255, 255, 255, 0.5);
-  transform: scale(1.1);
-}
-
-/* Carousel Indicators */
-.hero-indicators {
-  position: absolute;
-  bottom: 30px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 15px;
-  z-index: 3;
-}
-
-.indicator {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0.5);
-  background: rgba(255, 255, 255, 0.3);
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.indicator.active {
-  background: rgba(255, 255, 255, 0.8);
-  border-color: rgba(255, 255, 255, 0.9);
-  transform: scale(1.2);
-}
-
-/* Mobile responsiveness for hero carousel */
+/* Mobile responsiveness for hero section */
 @media (max-width: 768px) {
   main {
-    margin-top: 70px; /* Add top margin on mobile to account for header */
+    margin-top: 0; /* Keep consistent with desktop */
   }
   
-  .hero-carousel {
+  .hero {
     height: 70vh; /* Reduced height on mobile */
     width: 100vw;
     margin-left: calc(50% - 50vw); /* Keep full width */
+    padding-top: 70px; /* Reduced padding for mobile */
     min-height: 400px;
-  }
-  
-  /* Ensure background images don't overflow on mobile */
-  .hero-slide:nth-child(1),
-  .hero-slide:nth-child(2),
-  .hero-slide:nth-child(3) {
     background-attachment: scroll !important;
     background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
+    align-items: center; /* Ensure mobile also centers content */
   }
   
   .hero-content {
     padding: 0 15px;
+    margin: 0 auto; /* Center content on mobile */
   }
   
   .hero-content h2 {
@@ -339,26 +219,6 @@ main {
     font-size: 1rem;
     line-height: 1.4;
   }
-  
-  .hero-nav {
-    padding: 0 15px;
-  }
-  
-  .hero-prev, .hero-next {
-    width: 40px;
-    height: 40px;
-    font-size: 1.5rem;
-  }
-  
-  .hero-indicators {
-    bottom: 20px;
-    gap: 10px;
-  }
-  
-  .indicator {
-    width: 10px;
-    height: 10px;
-  }
 }
 
 /* Page Header */
@@ -367,7 +227,7 @@ main {
   color: white;
   text-align: center;
   padding: 40px 20px;
-  margin-top: 0;
+  margin-top: 80px; /* Add margin to account for fixed navbar */
 }
 
 .page-header h1 {
@@ -1117,34 +977,67 @@ main {
 
 /* Footer */
 footer {
-  background: linear-gradient(135deg, #1e293b, #334155);
-  color: white;
-  text-align: center;
-  padding: 40px 20px 20px;
+  background: #1e293b;
+  color: #94a3b8;
+  padding: 60px 20px 30px;
 }
 
 .footer-content {
   max-width: 1200px;
   margin: 0 auto;
+  text-align: center;
 }
 
-.footer-links {
-  margin: 20px 0;
+.footer-nav {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 30px;
+  gap: 40px;
+  margin-bottom: 40px;
 }
 
-.footer-links a {
-  color: #cbd5e1;
+.footer-nav a {
+  color: #94a3b8;
   text-decoration: none;
-  transition: color 0.3s ease;
+  font-size: 1rem;
   font-weight: 500;
+  transition: color 0.3s ease;
+  position: relative;
 }
 
-.footer-links a:hover {
-  color: #ff6b35;
+.footer-nav a:hover {
+  color: #f1f5f9;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.social-link {
+  color: #94a3b8;
+  transition: all 0.3s ease;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.social-link:hover {
+  color: #f1f5f9;
+  background: rgba(148, 163, 184, 0.1);
+  transform: translateY(-2px);
+}
+
+.footer-copyright {
+  border-top: 1px solid #334155;
+  padding-top: 30px;
+}
+
+.footer-copyright p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #64748b;
 }
 
 /* Join NCC Button */
@@ -1220,6 +1113,10 @@ footer {
 
   .hero p {
     font-size: 1.1rem;
+  }
+
+  .page-header {
+    margin-top: 70px; /* Adjust for mobile navbar height */
   }
 
   .page-header h1 {
@@ -1314,9 +1211,19 @@ footer {
     height: 200px;
   }
 
-  .footer-links {
+  .footer-nav {
     flex-direction: column;
-    gap: 15px;
+    gap: 25px;
+    margin-bottom: 30px;
+  }
+  
+  .footer-social {
+    gap: 25px;
+    margin-bottom: 30px;
+  }
+  
+  .footer-copyright {
+    padding-top: 20px;
   }
 
   .about-text {
