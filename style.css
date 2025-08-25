@@ -977,34 +977,67 @@ main {
 
 /* Footer */
 footer {
-  background: linear-gradient(135deg, #1e293b, #334155);
-  color: white;
-  text-align: center;
-  padding: 40px 20px 20px;
+  background: #1e293b;
+  color: #94a3b8;
+  padding: 60px 20px 30px;
 }
 
 .footer-content {
   max-width: 1200px;
   margin: 0 auto;
+  text-align: center;
 }
 
-.footer-links {
-  margin: 20px 0;
+.footer-nav {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 30px;
+  gap: 40px;
+  margin-bottom: 40px;
 }
 
-.footer-links a {
-  color: #cbd5e1;
+.footer-nav a {
+  color: #94a3b8;
   text-decoration: none;
-  transition: color 0.3s ease;
+  font-size: 1rem;
   font-weight: 500;
+  transition: color 0.3s ease;
+  position: relative;
 }
 
-.footer-links a:hover {
-  color: #ff6b35;
+.footer-nav a:hover {
+  color: #f1f5f9;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.social-link {
+  color: #94a3b8;
+  transition: all 0.3s ease;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.social-link:hover {
+  color: #f1f5f9;
+  background: rgba(148, 163, 184, 0.1);
+  transform: translateY(-2px);
+}
+
+.footer-copyright {
+  border-top: 1px solid #334155;
+  padding-top: 30px;
+}
+
+.footer-copyright p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #64748b;
 }
 
 /* Join NCC Button */
@@ -1178,9 +1211,19 @@ footer {
     height: 200px;
   }
 
-  .footer-links {
+  .footer-nav {
     flex-direction: column;
-    gap: 15px;
+    gap: 25px;
+    margin-bottom: 30px;
+  }
+  
+  .footer-social {
+    gap: 25px;
+    margin-bottom: 30px;
+  }
+  
+  .footer-copyright {
+    padding-top: 20px;
   }
 
   .about-text {
