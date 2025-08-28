@@ -54,9 +54,19 @@
         
         <div class="about-content">
           <div class="about-text">
-            <p>The National Cadet Corps (NCC) is the youth wing of the Indian Armed Forces with its headquarters in New Delhi. It is open to school and college students on voluntary basis. The NCC provides opportunities to the youth of the country for their all-round development with a sense of Duty, Commitment, Dedication, Discipline, and Moral Values so that they become able leaders and useful citizens.</p>
-            
-            <p>The NCC aims to develop character, comradeship, discipline, secular outlook, spirit of adventure and ideals of selfless service amongst young citizens. It further aims to create a pool of organized, trained and motivated youth with leadership qualities in all walks of life.</p>
+            <div class="about-text-container">
+              <p class="about-text-preview">
+                The National Cadet Corps (NCC) is the youth wing of the Indian Armed Forces with its headquarters in New Delhi. It is open to school and college students on voluntary basis...
+              </p>
+              
+              <div class="about-text-full" style="display: none;">
+                <p>The National Cadet Corps (NCC) is the youth wing of the Indian Armed Forces with its headquarters in New Delhi. It is open to school and college students on voluntary basis. The NCC provides opportunities to the youth of the country for their all-round development with a sense of Duty, Commitment, Dedication, Discipline, and Moral Values so that they become able leaders and useful citizens.</p>
+                
+                <p>The NCC aims to develop character, comradeship, discipline, secular outlook, spirit of adventure and ideals of selfless service amongst young citizens. It further aims to create a pool of organized, trained and motivated youth with leadership qualities in all walks of life.</p>
+              </div>
+              
+              <button class="read-more-btn" onclick="toggleAboutNCC()">Read More</button>
+            </div>
           </div>
         </div>
       </div>
@@ -71,11 +81,21 @@
         
         <div class="about-content">
           <div class="about-text">
-            <p>The 2 Karnataka Engineering Company NCC was established at the National Institute of Technology Karnataka, Surathkal in [Year of Establishment]. Our unit has been instrumental in developing leadership qualities and instilling discipline among the cadets of NITK.</p>
-            
-            <p>As an Engineering Company, we focus on developing technical skills alongside military training, preparing our cadets for both civilian and military careers. Our unit has consistently performed well in various state and national level competitions, bringing honor to our institution.</p>
-            
-            <p>The unit conducts regular training sessions, adventure activities, and social service programs, contributing to the holistic development of our cadets and service to the community.</p>
+            <div class="about-text-container">
+              <p class="about-text-preview">
+                The 2 Karnataka Engineering Company NCC was established at the National Institute of Technology Karnataka, Surathkal in [Year of Establishment]. Our unit has been instrumental in developing leadership qualities...
+              </p>
+              
+              <div class="about-text-full" style="display: none;">
+                <p>The 2 Karnataka Engineering Company NCC was established at the National Institute of Technology Karnataka, Surathkal in [Year of Establishment]. Our unit has been instrumental in developing leadership qualities and instilling discipline among the cadets of NITK.</p>
+                
+                <p>As an Engineering Company, we focus on developing technical skills alongside military training, preparing our cadets for both civilian and military careers. Our unit has consistently performed well in various state and national level competitions, bringing honor to our institution.</p>
+                
+                <p>The unit conducts regular training sessions, adventure activities, and social service programs, contributing to the holistic development of our cadets and service to the community.</p>
+              </div>
+              
+              <button class="read-more-btn" onclick="toggleAboutUnit()">Read More</button>
+            </div>
           </div>
         </div>
       </div>
@@ -95,7 +115,7 @@
             <div class="officer-photo">
               <img src="images/officers/oc-placeholder.jpg" alt="Officer Commanding" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>OC Photo</span>
+                <img src="images/officers/oc-placeholder.jpg" alt="Officer Commanding" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               </div>
               <div class="officer-overlay">
                 <div class="officer-details">
@@ -105,6 +125,10 @@
                 </div>
               </div>
             </div>
+            <div class="officer-info">
+              <h4>Col Nikhil Khullar</h4>
+              <p class="officer-rank">Officer Commanding</p>
+            </div>
           </div>
 
           <!-- Associate NCC Officers -->
@@ -112,16 +136,20 @@
             <div class="officer-photo">
               <img src="images/ano/ano_1.jpeg" alt="ANO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>ANO Photo</span>
+                <img src="images/ano/ano_1.jpeg" alt="ANO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               </div>
               <div class="officer-overlay">
                 <div class="officer-details">
-                  <h4>Capt Sam Johnson</h4>
+                  <h4>Capt. Sam Johnson</h4>
                   <p class="officer-name">Associate NCC Officer</p>
-                 <!-- <p c  lass="officer-rank">Captain</p> -->
+                 <!-- <p c  lass="officer-rank">Capt.ain</p> -->
                 
                 </div>
               </div>
+            </div>
+            <div class="officer-info">
+              <h4>Capt. Sam Johnson</h4>
+              <p class="officer-rank">Associate NCC Officer</p>
             </div>
           </div>
 
@@ -129,7 +157,7 @@
             <div class="officer-photo">
               <img src="images/ano/ano_2.jpeg" alt="ANO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>ANO Photo</span>
+                 <img src="images/ano/ano_2.jpeg" alt="ANO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               </div>
               <div class="officer-overlay">
                 <div class="officer-details">
@@ -139,6 +167,10 @@
 
                 </div>
               </div>
+            </div>
+            <div class="officer-info">
+              <h4>Capt Shivananda Nayak</h4>
+              <p class="officer-rank">Associate NCC Officer</p>
             </div>
           </div>
 
@@ -157,7 +189,7 @@
             <div class="cadet-photo">
               <img src="images/suo/suo_1.png" alt="SUO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>SUO Photo</span>
+                <img src="images/suo/suo_1.png" alt="SUO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               </div>
               <div class="cadet-overlay">
                 <div class="cadet-details">
@@ -168,13 +200,18 @@
                 </div>
               </div>
             </div>
+            <div class="cadet-info">
+              <h4>Gururaj Rathod</h4>
+              <p class="cadet-rank">Cadet Senior Under Officer</p>
+              <p class="cadet-branch">EEE 3rd year</p>
+            </div>
           </div>
 
           <div class="cadet-card">
             <div class="cadet-photo">
               <img src="images/suo/suo_2.png" alt="SUO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>SUO Photo</span>
+                <img src="images/suo/suo_2.png" alt="SUO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               </div>
               <div class="cadet-overlay">
                 <div class="cadet-details">
@@ -184,6 +221,11 @@
 
                 </div>
               </div>
+            </div>
+            <div class="cadet-info">
+              <h4>Gnaneswari K N</h4>
+              <p class="cadet-rank">Cadet Senior Under Officer</p>
+              <p class="cadet-branch">CSE 4th year</p>
             </div>
           </div>
         </div>
@@ -226,5 +268,40 @@
   </footer>
 
   <script src="js/ncc-main.js"></script>
+  <script>
+    function toggleAboutNCC() {
+      const previewText = document.querySelector('.about-text-container .about-text-preview');
+      const fullText = document.querySelector('.about-text-container .about-text-full');
+      const button = document.querySelector('.about-text-container .read-more-btn');
+      
+      if (fullText.style.display === 'none' || fullText.style.display === '') {
+        previewText.style.display = 'none';
+        fullText.style.display = 'block';
+        button.textContent = 'Read Less';
+      } else {
+        previewText.style.display = 'block';
+        fullText.style.display = 'none';
+        button.textContent = 'Read More';
+      }
+    }
+    
+    function toggleAboutUnit() {
+      const containers = document.querySelectorAll('.about-text-container');
+      const unitContainer = containers[1]; // Second container is for the unit section
+      const previewText = unitContainer.querySelector('.about-text-preview');
+      const fullText = unitContainer.querySelector('.about-text-full');
+      const button = unitContainer.querySelector('.read-more-btn');
+      
+      if (fullText.style.display === 'none' || fullText.style.display === '') {
+        previewText.style.display = 'none';
+        fullText.style.display = 'block';
+        button.textContent = 'Read Less';
+      } else {
+        previewText.style.display = 'block';
+        fullText.style.display = 'none';
+        button.textContent = 'Read More';
+      }
+    }
+  </script>
 </body>
 </html>

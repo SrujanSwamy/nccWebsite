@@ -12,7 +12,7 @@ const trainingImages = {
       caption: 'Cadets practicing parade formation'
     },
     {
-      src: 'images/training/drill/2.jpg',
+      src: 'images/training/drill/2.png',
       alt: 'Drill Training - Ceremonial Drill',
       caption: 'Ceremonial drill practice session'
     },
@@ -25,7 +25,13 @@ const trainingImages = {
       src: 'images/training/drill/4.jpg',
       alt: 'Drill Training - Group Formation',
       caption: 'Group formation and coordination'
-    }
+    },
+    {
+      src: 'images/training/drill/5.jpg',
+      alt: 'Drill Training - Group Formation',
+      caption: 'Group formation and coordination'
+    },
+    
   ],
   field: [
     {
