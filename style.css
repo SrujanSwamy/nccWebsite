@@ -1318,7 +1318,7 @@ footer {
 }
 
 .carousel-header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #1e293b;
   color: white;
   padding: 20px 25px;
   display: flex;
@@ -1453,7 +1453,7 @@ footer {
   height: 80%; /* Large but not overwhelming */
   max-width: 800px; /* Increased maximum */
   max-height: 550px; /* Increased maximum */
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #1e293b;
   display: flex;
   align-items: center;
   justify-content: center;

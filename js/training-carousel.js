@@ -29,22 +29,22 @@ const trainingImages = {
   ],
   field: [
     {
-      src: 'images/training/field/field-1.jpg',
+      src: 'images/training/field/1.jpg',
       alt: 'Field Training - Outdoor Exercise',
       caption: 'Field training exercises'
     },
     {
-      src: 'images/training/field/field-2.jpg',
+      src: 'images/training/field/2.jpg',
       alt: 'Field Training - Map Reading',
       caption: 'Map reading and navigation training'
     },
     {
-      src: 'images/training/field/field-3.jpg',
+      src: 'images/training/field/3.jpg',
       alt: 'Field Training - Tactical Movement',
       caption: 'Tactical movement practice'
     },
     {
-      src: 'images/training/field/field-4.jpg',
+      src: 'images/training/field/4.jpg',
       alt: 'Field Training - Survival Skills',
       caption: 'Survival skills training session'
     }
@@ -88,22 +88,22 @@ const trainingImages = {
   ],
   adventure: [
     {
-      src: 'images/training/adventure/adventure-1.jpg',
+      src: 'images/training/adventure/1.jpg',
       alt: 'Adventure Training - Rock Climbing',
       caption: 'Rock climbing adventure activity'
     },
     {
-      src: 'images/training/adventure/adventure-2.jpg',
+      src: 'images/training/adventure/2.jpg',
       alt: 'Adventure Training - Trekking',
       caption: 'Mountain trekking expedition'
     },
     {
-      src: 'images/training/adventure/adventure-3.jpg',
+      src: 'images/training/adventure/3.jpeg',
       alt: 'Adventure Training - River Crossing',
       caption: 'River crossing training'
     },
     {
-      src: 'images/training/adventure/adventure-4.jpg',
+      src: 'images/training/adventure/4.jpeg',
       alt: 'Adventure Training - Team Building',
       caption: 'Adventure-based team building'
     }
@@ -132,22 +132,22 @@ const trainingImages = {
   ],
   leadership: [
     {
-      src: 'images/training/leadership/leadership-1.jpg',
+      src: 'images/training/leadership/1.jpg',
       alt: 'Leadership Training - Group Discussion',
       caption: 'Leadership group discussion session'
     },
     {
-      src: 'images/training/leadership/leadership-2.jpg',
+      src: 'images/training/leadership/2.jpg',
       alt: 'Leadership Training - Command Tasks',
       caption: 'Command task execution'
     },
     {
-      src: 'images/training/leadership/leadership-3.jpg',
+      src: 'images/training/leadership/3.jpg',
       alt: 'Leadership Training - Decision Making',
       caption: 'Decision making exercises'
     },
     {
-      src: 'images/training/leadership/leadership-4.jpg',
+      src: 'images/training/leadership/4.jpg',
       alt: 'Leadership Training - Presentation',
       caption: 'Leadership skills presentation'
     }
