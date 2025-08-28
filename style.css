@@ -1070,9 +1070,11 @@ footer {
   }
 
   .header-content {
-    flex-direction: column;
-    gap: 10px;
-    padding: 0 10px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 0 20px;
   }
 
   .logo {
@@ -1086,7 +1088,7 @@ footer {
   
   .logo-section {
     justify-content: center;
-    width: 100%;
+    flex: 1;
   }
   
   nav {
@@ -1095,9 +1097,11 @@ footer {
 
   .mobile-menu-btn {
     display: block;
-    position: absolute;
-    top: 20px;
-    right: 20px;
+    position: relative;
+    top: auto;
+    right: auto;
+    margin-left: 10px;
+    flex-shrink: 0;
   }
 
   /* Main margin is handled by hero carousel mobile section */
@@ -1146,7 +1150,7 @@ footer {
   }
 
   .officer-card {
-    height: 320px; /* Same as cadet mobile height */
+    height: auto; /* Auto height to accommodate info below */
     max-width: 260px; /* Same as cadet mobile width */
   }
 
@@ -1176,7 +1180,7 @@ footer {
   }
 
   .cadet-card {
-    height: 320px; /* Taller mobile height for officer photos */
+    height: auto; /* Auto height to accommodate info below */
     max-width: 260px; /* Adjusted mobile width */
   }
 
@@ -1239,6 +1243,70 @@ footer {
     justify-content: center;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
+  }
+
+  /* Hide overlay animations on mobile, show names below */
+  .officer-overlay,
+  .cadet-overlay {
+    display: none !important;
+  }
+
+  /* Officer info below photo for mobile */
+  .officer-info {
+    display: block !important;
+    text-align: center;
+    margin-top: 15px;
+    padding: 0 10px;
+  }
+
+  .officer-photo {
+    height: 320px; /* Fixed height for photo section */
+  }
+
+  .officer-info h4 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: #1e293b;
+  }
+
+  .officer-info .officer-rank {
+    color: #ff6b35;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  /* Cadet info below photo for mobile */
+  .cadet-info {
+    display: block !important;
+    text-align: center;
+    margin-top: 15px;
+    padding: 0 10px;
+  }
+
+  .cadet-photo {
+    height: 320px; /* Fixed height for photo section */
+  }
+
+  .cadet-info h4 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: #1e293b;
+  }
+
+  .cadet-info .cadet-rank {
+    color: #ff6b35;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 3px;
+  }
+
+  .cadet-info .cadet-branch {
+    color: #64748b;
+    font-size: 0.85rem;
+    margin: 0;
   }
 
   .event-item,
@@ -1787,6 +1855,25 @@ footer {
   .read-more-btn {
     display: none !important;
   }
+
+  /* Hide officer and cadet info on desktop - use overlays instead */
+  .officer-info,
+  .cadet-info {
+    display: none !important;
+  }
+
+  /* About sections: show full content on desktop */
+  .about-text-preview {
+    display: none !important;
+  }
+  
+  .about-text-full {
+    display: block !important;
+  }
+  
+  .about-text-container .read-more-btn {
+    display: none !important;
+  }
 }
 
 @keyframes fadeIn {
@@ -1867,6 +1954,19 @@ footer {
   /* Read More functionality only on mobile */
   .read-more-btn {
     display: block;
+  }
+
+  /* About sections read more functionality on mobile */
+  .about-text-container .read-more-btn {
+    display: block;
+  }
+
+  .about-text-preview {
+    margin-bottom: 0;
+  }
+
+  .about-text-full {
+    animation: fadeIn 0.3s ease-in-out;
   }
 }
 
