@@ -23,7 +23,7 @@
         <a href="index.html" class="nav-link">Home</a>
         <a href="training.html" class="nav-link">Training</a>
         <a href="achievers.html" class="nav-link active">Achievers</a>
-        <a href="joinNCC.html" class="nav-link">Join NCC</a>
+        <a href="joinNCC.html" class="nav-link" style="background-color:#EF1C25; font-weight: bold;">Join NCC</a>
       </nav>
       <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
       <div class="mobile-nav" id="mobileNav">
@@ -51,7 +51,7 @@
           <h3>Our Pride</h3>
           <p>Alumni who have made their mark in the Armed Forces</p>
         </div> -->
-        
+<!--         
         <div class="stats-grid">
           <div class="stat-card">
             <div class="stat-number">[X]</div>
@@ -68,6 +68,68 @@
           <div class="stat-card">
             <div class="stat-number">[A]</div>
             <div class="stat-label">Total Commissioned Officers</div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Success Story Blog Card -->
+    <section class="content-section" style="background: white;">
+      <div class="container">
+        <div class="section-header">
+          <h3>Cadet Success Story</h3>
+          <p>From NCC training to serving the nation with honor</p>
+        </div>
+        
+        <div class="blog-card">
+          <div class="blog-photo-section">
+            <div class="blog-photo">
+             <img src="images/achievers/1.png" alt="Success Story" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="photo-placeholder">
+                 <img src="images/achievers/1.png" alt="Success Story" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <!-- <span>Officer Photo</span> -->
+              </div>
+            </div>
+            <div class="officer-info">
+              <h4>Sub Lt. Anannya Rao</h4>
+              <p class="officer-rank">Sub-Lieutenant, Indian Navy</p>
+            </div>
+          </div>
+          
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span class="blog-date">May 31, 2024</span>
+              <span class="blog-category">Success Story</span>
+            </div>
+
+           <a href="https://www.thehindu.com/news/cities/Mangalore/anannya-rao-alumns-of-nit-k-joins-indian-navy-as-sub-lieutenant/article69686747.ece" class="blog-title" target="_blank" rel="noopener noreferrer">Anannya Rao, alumna of NITK joins Indian Navy as Sub-Lieutenant</a>
+
+            <p class="blog-excerpt">
+              Anannya Rao, a 2024 batch Mechanical Engineering graduate from the National Institute of Technology - Karnataka (NITK), Surathkal, and a former NCC cadet, has been commissioned into the Indian Navy as Sub-Lieutenant.
+            </p>
+            
+            <div class="blog-text-container">
+              <p class="blog-text blog-text-preview">
+                Following a 10-month intensive military training programme at the Indian Naval Academy, Ezhimala, Anannya, from Mangaluru was formally inducted into the Navy during the Passing Out Parade held on May 31...
+              </p>
+              
+              <div class="blog-text-full" style="display: none;">
+                <p class="blog-text">
+                  Following a 10-month intensive military training programme at the Indian Naval Academy, Ezhimala, Anannya, from Mangaluru was formally inducted into the Navy during the Passing Out Parade held on May 31. Her foundation in engineering fuelled her aspiration to serve the country. Her success in military examinations and training stands as a proud achievement in her journey, the NITK said.
+                </p>
+
+                <p class="blog-text">
+                  Speaking on her commissioning, she said: "Dream it, plan it, work for it and achieve it." The NITK family congratulated Ms. Anannya for her accomplishment, the release said.
+                </p>
+              </div>
+              
+              <button class="read-more-btn" onclick="toggleReadMore()">Read More</button>
+            </div>
+            
+            <div class="blog-footer">
+              <span class="read-time">1 min read</span>
+              <span class="source-attribution">Source: The Hindu Bureau, Mangaluru</span>
+            </div>
           </div>
         </div>
       </div>
@@ -274,7 +336,6 @@
         <a href="achievers.html">Achievers</a>
         <a href="joinNCC.html">Join NCC</a>
         <a href="#contact">Contact</a>
-        <a href="#gallery">Gallery</a>
       </div>
       
       <div class="footer-social">
@@ -302,5 +363,22 @@
   </footer>
 
   <script src="js/ncc-main.js"></script>
+  <script>
+    function toggleReadMore() {
+      const previewText = document.querySelector('.blog-text-preview');
+      const fullText = document.querySelector('.blog-text-full');
+      const button = document.querySelector('.read-more-btn');
+      
+      if (fullText.style.display === 'none' || fullText.style.display === '') {
+        previewText.style.display = 'none';
+        fullText.style.display = 'block';
+        button.textContent = 'Read Less';
+      } else {
+        previewText.style.display = 'block';
+        fullText.style.display = 'none';
+        button.textContent = 'Read More';
+      }
+    }
+  </script>
 </body>
 </html>
