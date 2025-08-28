@@ -1706,7 +1706,7 @@ footer {
 
 .blog-photo-section .officer-info {
   text-align: center;
-  display: block;
+  display: block !important;
 }
 
 .blog-photo-section .officer-info h4 {
