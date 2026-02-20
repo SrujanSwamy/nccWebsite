@@ -4,12 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NCC 2 KAR ENGR COY - NITK Surathkal</title>
+  <link rel="icon" type="image/png" href="images/ncc-logo.png">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header>
     <div class="header-content">
-      <div class="logo-section">
+      <a href="index.html" style="text-decoration: none; color: white;"><div class="logo-section">
         <div class="logo">
           <img src="images/ncc-logo.png" alt="NCC Logo" class="logo-img">
         </div>
@@ -18,16 +20,19 @@
           <p>National Institute of Technology Karnataka</p>
         </div>
       </div>
+    </a>
       <nav id="mainNav">
         <a href="index.html" class="nav-link active">Home</a>
         <a href="training.html" class="nav-link">Training</a>
         <a href="achievers.html" class="nav-link">Achievers</a>
+        <a href="joinNCC.html" class="nav-link" style="background-color:#EF1C25; font-weight: bold; ;">Join NCC</a>
       </nav>
       <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
       <div class="mobile-nav" id="mobileNav">
         <a href="index.html" class="nav-link">Home</a>
         <a href="training.html" class="nav-link">Training</a>
         <a href="achievers.html" class="nav-link">Achievers</a>
+        <a href="joinNCC.html" class="nav-link "  >Join NCC</a>
       </div>
     </div>
   </header>
@@ -37,7 +42,7 @@
     <section class="hero">
       <div class="hero-content">
         <h2>Unity and Discipline</h2>
-        <p>2 Karnataka Engineering Company NCC - National Institute of Technology Karnataka</p>
+        <p>2 KAR ENGR COY NCC - National Institute of Technology Karnataka</p>
       </div>
     </section>
 
@@ -47,12 +52,22 @@
         <div class="section-header">
           <h3>About National Cadet Corps</h3>
         </div>
-        
+            
         <div class="about-content">
           <div class="about-text">
-            <p>The National Cadet Corps (NCC) is the youth wing of the Indian Armed Forces with its headquarters in New Delhi. It is open to school and college students on voluntary basis. The NCC provides opportunities to the youth of the country for their all-round development with a sense of Duty, Commitment, Dedication, Discipline, and Moral Values so that they become able leaders and useful citizens.</p>
-            
-            <p>The NCC aims to develop character, comradeship, discipline, secular outlook, spirit of adventure and ideals of selfless service amongst young citizens. It further aims to create a pool of organized, trained and motivated youth with leadership qualities in all walks of life.</p>
+            <div class="about-text-container">
+              <p class="about-text-preview">
+                The National Cadet Corps (NCC) is the youth wing of the Indian Armed Forces with its headquarters in New Delhi. It is open to school and college students on voluntary basis...
+              </p>
+              
+              <div class="about-text-full" style="display: none;">
+                <p>The National Cadet Corps (NCC) is the youth wing of the Indian Armed Forces with its headquarters in New Delhi. It is open to school and college students on voluntary basis. Cadets undergo a range of activities, including parades, drill, rifle training, and various adventure sports. The organization plays a vital role in nation-building and in preparing the youth to take on leadership roles in all walks of life, including serving in the armed forces.</p>
+                
+                <p>The NCC aims to develop character, comradeship, discipline, secular outlook, spirit of adventure and ideals of selfless service amongst young citizens. It further aims to create a pool of organized, trained and motivated youth with leadership qualities in all walks of life.</p>
+              </div>
+              
+              <button class="read-more-btn" onclick="toggleAboutNCC()">Read More</button>
+            </div>
           </div>
         </div>
       </div>
@@ -67,11 +82,21 @@
         
         <div class="about-content">
           <div class="about-text">
-            <p>The 2 Karnataka Engineering Company NCC was established at the National Institute of Technology Karnataka, Surathkal in [Year of Establishment]. Our unit has been instrumental in developing leadership qualities and instilling discipline among the cadets of NITK.</p>
-            
-            <p>As an Engineering Company, we focus on developing technical skills alongside military training, preparing our cadets for both civilian and military careers. Our unit has consistently performed well in various state and national level competitions, bringing honor to our institution.</p>
-            
-            <p>The unit conducts regular training sessions, adventure activities, and social service programs, contributing to the holistic development of our cadets and service to the community.</p>
+            <div class="about-text-container">
+              <p class="about-text-preview">
+                The 2 KAR ENGR COY NCC was established at the National Institute of Technology Karnataka, Surathkal in 1963.  It is a distinguished engineering company of the National Cadet Corps...
+              </p>
+              
+              <div class="about-text-full" style="display: none;">
+                <p>The 2 KAR ENGR COY NCC was established at the National Institute of Technology Karnataka, Surathkal in 1963. It is a distinguished engineering company of the National Cadet Corps, affiliated with the Mangalore Group, under the Karnataka and Goa Directorate.</p>
+                
+                <p> We combine academic life with military training, including drill and adventure activities like trekking, which builds both physical and mental resilience. More than just a unit, we are a family dedicated to social service and community building. Our goal is to prepare confident and responsible individuals who are ready to serve the nation with courage and purpose.</p>
+                
+                <p>The unit conducts regular training sessions, adventure activities, and social service programs, contributing to the holistic development of our cadets and service to the community.</p>
+              </div>
+              
+              <button class="read-more-btn" onclick="toggleAboutUnit()">Read More</button>
+            </div>
           </div>
         </div>
       </div>
@@ -91,93 +116,117 @@
             <div class="officer-photo">
               <img src="images/officers/oc-placeholder.jpg" alt="Officer Commanding" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>OC Photo</span>
+                <img src="images/officers/oc-placeholder.jpg" alt="Officer Commanding" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              </div>
+              <div class="officer-overlay">
+                <div class="officer-details">
+                  <h4>Lt Col. Nikhil Khullar</h4>
+                  <p class="officer-name">Officer Commanding</p>
+                 
+                </div>
               </div>
             </div>
             <div class="officer-info">
-              <h4>Officer Commanding</h4>
-              <p class="officer-name">[OC Name]</p>
-              <p class="officer-rank">[Rank]</p>
+              <h4>Lt Col. Nikhil Khullar</h4>
+              <p class="officer-rank">Officer Commanding</p>
             </div>
           </div>
 
           <!-- Associate NCC Officers -->
           <div class="officer-card">
             <div class="officer-photo">
-              <img src="images/officers/ano1-placeholder.jpg" alt="ANO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <img src="images/ano/ano_1.jpeg" alt="ANO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>ANO Photo</span>
+                <img src="images/ano/ano_1.jpeg" alt="ANO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              </div>
+              <div class="officer-overlay">
+                <div class="officer-details">
+                  <h4>Capt. Sam Johnson</h4>
+                  <p class="officer-name">Associate NCC Officer</p>
+                 <!-- <p c  lass="officer-rank">Capt.ain</p> -->
+                
+                </div>
               </div>
             </div>
             <div class="officer-info">
-              <h4>Associate NCC Officer</h4>
-              <p class="officer-name">[ANO Name 1]</p>
-              <p class="officer-rank">[Designation]</p>
+              <h4>Capt. Sam Johnson</h4>
+              <p class="officer-rank">Associate NCC Officer</p>
             </div>
           </div>
 
           <div class="officer-card">
             <div class="officer-photo">
-              <img src="images/officers/ano2-placeholder.jpg" alt="ANO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <img src="images/ano/ano_2.jpeg" alt="ANO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>ANO Photo</span>
+                 <img src="images/ano/ano_2.jpeg" alt="ANO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              </div>
+              <div class="officer-overlay">
+                <div class="officer-details">
+                  <h4>Capt. Shivananda Nayak</h4>
+                  <p class="officer-name">Associate NCC Officer</p>
+                  <!-- //<p class="officer-rank">Captain</p> -->
+
+                </div>
               </div>
             </div>
             <div class="officer-info">
-              <h4>Associate NCC Officer</h4>
-              <p class="officer-name">[ANO Name 2]</p>
-              <p class="officer-rank">[Designation]</p>
+              <h4>Capt. Shivananda Nayak</h4>
+              <p class="officer-rank">Associate NCC Officer</p>
             </div>
           </div>
 
-          <!-- PI Staff -->
-          <div class="officer-card">
-            <div class="officer-photo">
-              <img src="images/officers/pi-placeholder.jpg" alt="PI Staff" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-              <div class="photo-placeholder">
-                <span>PI Staff Photo</span>
-              </div>
-            </div>
-            <div class="officer-info">
-              <h4>Permanent Instructor</h4>
-              <p class="officer-name">[PI Staff Name]</p>
-              <p class="officer-rank">[Rank]</p>
-            </div>
-          </div>
+          
+          
         </div>
 
         <!-- Senior Cadets Section -->
         <div class="section-header" style="margin-top: 60px;">
-          <h3>Senior Under Officers</h3>
+          <h3>Cadet Senior Under Officers</h3>
           <p>Top cadet leaders of our unit</p>
         </div>
         
         <div class="cadets-grid">
           <div class="cadet-card">
             <div class="cadet-photo">
-              <img src="images/officers/suo1-placeholder.jpg" alt="SUO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <img src="images/suo/suo_1.png" alt="SUO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>SUO Photo</span>
+                <img src="images/suo/suo_1.png" alt="SUO 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              </div>
+              <div class="cadet-overlay">
+                <div class="cadet-details">
+                  <h4>CSUO Gururaj Rathod</h4>
+<!--                   <p class="cadet-rank">Cadet Senior Under Officer</p> -->
+                  <p class="cadet-branch">EEE 3rd year</p>
+                  
+                </div>
               </div>
             </div>
             <div class="cadet-info">
-              <h4>[SUO Name 1]</h4>
-              <p class="cadet-rank">Senior Under Officer</p>
-              <p class="cadet-branch">[Branch] [Year]</p>
+              <h4>CSUO Gururaj Rathod</h4>
+<!--               <p class="cadet-rank">Cadet Senior Under Officer</p> -->
+              <p class="cadet-branch">EEE 3rd year</p>
             </div>
           </div>
 
           <div class="cadet-card">
             <div class="cadet-photo">
-              <img src="images/officers/suo2-placeholder.jpg" alt="SUO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <img src="images/suo/suo_2.png" alt="SUO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="photo-placeholder">
-                <span>SUO Photo</span>
+                <img src="images/suo/suo_2.png" alt="SUO 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              </div>
+              <div class="cadet-overlay">
+                <div class="cadet-details">
+                  <h4>CSUO Gnaneswari K N</h4>
+<!--                   <p class="cadet-rank">Cadet Senior Under Officer</p> -->
+                  <p class="cadet-branch">CSE 4th year</p>
+
+                </div>
               </div>
             </div>
             <div class="cadet-info">
-              <h4>[SUO Name 2]</h4>
-              <p class="cadet-rank">Senior Under Officer</p>
-              <p class="cadet-branch">[Branch] [Year]</p>
+              <h4>CSUO Gnaneswari K N</h4>
+<!--               <p class="cadet-rank">Cadet Senior Under Officer</p> -->
+              <p class="cadet-branch">CSE 4th year</p>
             </div>
           </div>
         </div>
@@ -187,16 +236,73 @@
 
   <footer>
     <div class="footer-content">
-      <p>&copy; 2025 NCC 2 KAR ENGR COY - National Institute of Technology Karnataka | Unity and Discipline</p>
-      <div class="footer-links">
+      <div class="footer-nav">
         <a href="index.html">Home</a>
         <a href="training.html">Training</a>
         <a href="achievers.html">Achievers</a>
+        <a href="joinNCC.html">Join NCC</a>
+        <a href="https://www.instagram.com/ncc_nitk/?hl=en" target="_blank" rel="noopener noreferrer">Contact</a>
       </div>
-      <p style="margin-top: 15px; opacity: 0.8;">Serving the Nation with Pride</p>
+<!--       
+      <div class="footer-social">
+        <a href="https://www.instagram.com/ncc_nitk/?hl=en" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="X (Twitter)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+        </a>
+      </div> -->
+      
+      <div class="footer-copyright">
+        <p>&copy; 2025 NCC 2 KAR ENGR COY - National Institute of Technology Karnataka. All rights reserved.</p>
+      </div>
     </div>
   </footer>
 
   <script src="js/ncc-main.js"></script>
+  <script>
+    function toggleAboutNCC() {
+      const previewText = document.querySelector('.about-text-container .about-text-preview');
+      const fullText = document.querySelector('.about-text-container .about-text-full');
+      const button = document.querySelector('.about-text-container .read-more-btn');
+      
+      if (fullText.style.display === 'none' || fullText.style.display === '') {
+        previewText.style.display = 'none';
+        fullText.style.display = 'block';
+        button.textContent = 'Read Less';
+      } else {
+        previewText.style.display = 'block';
+        fullText.style.display = 'none';
+        button.textContent = 'Read More';
+      }
+    }
+    
+    function toggleAboutUnit() {
+      const containers = document.querySelectorAll('.about-text-container');
+      const unitContainer = containers[1]; // Second container is for the unit section
+      const previewText = unitContainer.querySelector('.about-text-preview');
+      const fullText = unitContainer.querySelector('.about-text-full');
+      const button = unitContainer.querySelector('.read-more-btn');
+      
+      if (fullText.style.display === 'none' || fullText.style.display === '') {
+        previewText.style.display = 'none';
+        fullText.style.display = 'block';
+        button.textContent = 'Read Less';
+      } else {
+        previewText.style.display = 'block';
+        fullText.style.display = 'none';
+        button.textContent = 'Read More';
+      }
+    }
+  </script>
 </body>
 </html>
