@@ -138,7 +138,7 @@ main {
   padding-top: 80px; /* Reduced padding since we're centering content */
   overflow: hidden;
   background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), 
-              url('images/hero_section/1.jpg');
+              url('images/hero_section/1.JPG');
   background-size: cover;
   background-position: center center;
   background-attachment: scroll;

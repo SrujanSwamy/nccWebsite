@@ -7,12 +7,7 @@ let currentTrainingType = '';
 const trainingImages = {
   drill: [
     {
-      src: 'images/training/drill/1.jpg',
-      alt: 'Drill Training - Parade Formation',
-      caption: 'Cadets practicing parade formation'
-    },
-    {
-      src: 'images/training/drill/2.png',
+      src: 'images/training/drill/2.jpg',
       alt: 'Drill Training - Ceremonial Drill',
       caption: 'Ceremonial drill practice session'
     },
@@ -31,6 +26,16 @@ const trainingImages = {
       alt: 'Drill Training - Group Formation',
       caption: 'Group formation and coordination'
     },
+    {
+      src: 'images/training/drill/6.jpg',
+      alt: 'Drill Training - Parade Formation',
+      caption: 'Cadets practicing parade formation'
+    },
+    {
+      src: 'images/training/drill/1.jpg',
+      alt: 'Drill Training - Parade Formation',
+      caption: 'Cadets practicing parade formation'
+    },
     
   ],
   field: [
@@ -44,16 +49,7 @@ const trainingImages = {
       alt: 'Field Training - Map Reading',
       caption: 'Map reading and navigation training'
     },
-    {
-      src: 'images/training/field/3.jpg',
-      alt: 'Field Training - Tactical Movement',
-      caption: 'Tactical movement practice'
-    },
-    {
-      src: 'images/training/field/4.jpg',
-      alt: 'Field Training - Survival Skills',
-      caption: 'Survival skills training session'
-    }
+    
   ],
   weapon: [
     {
@@ -90,7 +86,17 @@ const trainingImages = {
       src: 'images/training/weapon training/7.jpg',
       alt: 'Weapon Training - Target Practice',
       caption: 'Target practice and accuracy training'
-    }
+    },
+    {
+      src: 'images/training/weapon training/8.jpg',
+      alt: 'Weapon Training - Target Practice',
+      caption: 'Target practice and accuracy training'
+    },
+    {
+      src: 'images/training/weapon training/9.jpg',
+      alt: 'Weapon Training - Target Practice',
+      caption: 'Target practice and accuracy training'
+    }    
   ],
   adventure: [
     {
@@ -116,25 +122,21 @@ const trainingImages = {
   ],
   camp: [
     {
-      src: 'images/training/camp/camp-1.jpg',
+      src: 'images/training/camp/1.jpg',
       alt: 'Camp Training - CATC',
       caption: 'Combined Annual Training Camp'
     },
     {
-      src: 'images/training/camp/camp-2.jpg',
+      src: 'images/training/camp/2.jpg',
       alt: 'Camp Training - Activities',
       caption: 'Camp training activities'
     },
     {
-      src: 'images/training/camp/camp-3.jpg',
+      src: 'images/training/camp/3.jpg',
       alt: 'Camp Training - Accommodation',
       caption: 'Camp accommodation and facilities'
     },
-    {
-      src: 'images/training/camp/camp-4.jpg',
-      alt: 'Camp Training - Group Photo',
-      caption: 'Camp participants group photo'
-    }
+  
   ],
   leadership: [
     {
@@ -142,21 +144,7 @@ const trainingImages = {
       alt: 'Leadership Training - Group Discussion',
       caption: 'Leadership group discussion session'
     },
-    {
-      src: 'images/training/leadership/2.jpg',
-      alt: 'Leadership Training - Command Tasks',
-      caption: 'Command task execution'
-    },
-    {
-      src: 'images/training/leadership/3.jpg',
-      alt: 'Leadership Training - Decision Making',
-      caption: 'Decision making exercises'
-    },
-    {
-      src: 'images/training/leadership/4.jpg',
-      alt: 'Leadership Training - Presentation',
-      caption: 'Leadership skills presentation'
-    }
+    
   ]
 };
 
